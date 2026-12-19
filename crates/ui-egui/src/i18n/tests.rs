@@ -698,6 +698,7 @@ fn language_commands_cover_every_language() {
         ("app.language.polish", Locale::Pl),
         ("app.language.czech", Locale::Cs),
         ("app.language.italian", Locale::It),
+        ("app.language.malagasy", Locale::Mg),
         ("app.language.georgian", Locale::Ka),
         ("app.language.swedish", Locale::Sv),
         ("app.language.finnish", Locale::Fi),
